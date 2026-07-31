@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Anniversary</title>
+
+  <!-- Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Background Tulip -->
+  <div class="petals"></div>
+
+  <!-- =========================
+       HALAMAN LOGIN
+  ========================== -->
+  <section id="loginPage" class="center">
+
+    <div class="glass card">
+
+      <div class="envelope">💌</div>
+
+      <h1>Anniversary</h1>
+
+      <p>Masukkan password tanggal jadian kita 🤍</p>
+
+      <input
+        type="password"
+        id="password"
+        placeholder="06042026"
+      >
+
+      <button onclick="checkPassword(06042026)">
+        Buka Surat 💌
+      </button>
+
+      <p id="error" class="error"></p>
+
+    </div>
+
+  </section>
+
+  <!-- =========================
+       HALAMAN UTAMA
+  ========================== -->
+  <section id="mainPage" class="hidden">
+
+    <div class="glass card">
+
+      <h1>Anniversary</h1>
+
+      <!-- Informasi -->
+      <div class="meta">
+
+        <p><strong>Nama Pengirim:</strong> Alfi</p>
+
+        <p><strong>Nama Penerima:</strong> Mhura</p>
+
+        <p><strong>Tanggal Jadian:</strong> 06 April 2026</p>
+
+      </div>
+
+      <!-- Counter -->
+      <div class="counter">
+
+        <h2>Waktu kita bersama</h2>
+
+        <div id="counterText">
+          0 hari 0 jam 0 menit 0 detik
+        </div>
+
+      </div>
+
+      <!-- Tombol Musik -->
+<div class="music">
+  <button id="musicBtn" onclick="toggleMusic()">
+    🎵 Putar Musik
+  </button>
+</div>
+
+<!-- Player YouTube -->
+<div id="player" style="width:0;height:0;overflow:hidden;"></div>
+
+<!-- YouTube API -->
+<script src="https://www.youtube.com/iframe_api"></script>
+
+      <!-- Surat -->
+      <h2>Surat Cinta</h2>
+
+      <div id="letter" class="letter"></div>
+
+    </div>
+
+    <!-- =========================
+         QUIZ
+    ========================== -->
+    <div class="glass card">
+
+      <h2>Quiz Anniversary 💖</h2>
+
+      <div class="q">
+
+        <p>1. Kapan kita jadian?</p>
+
+        <label>
+          <input type="radio" name="q1" value="1">
+          6 April 2026
+        </label>
+
+        <label>
+          <input type="radio" name="q1" value="0">
+          6 Mei 2026
+        </label>
+
+      </div>
+
+      <div class="q">
+
+        <p>2. Anniversary ini yang ke berapa?</p>
+
+        <label>
+          <input type="radio" name="q2" value="1">
+          4 Bulan
+        </label>
+
+        <label>
+          <input type="radio" name="q2" value="0">
+          5 Bulan
+        </label>
+
+      </div>
+
+      <div class="q">
+
+        <p>3. Siapa yang paling cantik?</p>
+
+        <label>
+          <input type="radio" name="q3" value="1">
+          Calon istri mhura
+        </label>
+
+        <label>
+          <input type="radio" name="q3" value="1">
+          Alfi
+        </label>
+
+        <label>
+          <input type="radio" name="q3" value="0">
+          Kucing 😆
+        </label>
+
+      </div>
+
+      <button onclick="checkQuiz()">
+        Kirim Jawaban 🤍
+      </button>
+
+    </div>
+
+  </section>
+
+  <!-- =========================
+       POPUP
+  ========================== -->
+  <div id="popup" class="popup hidden">
+
+    <div class="glass popup-card">
+
+      <h2>🥺❤️</h2>
+
+      <p>Selamat Sayang Semua Jawaban Benar.</p>
+
+      <p>Love you🤍</p>
+
+      <button onclick="closePopup()">
+        Tutup
+      </button>
+
+    </div>
+
+  </div>
+
+  <!-- =========================
+       YOUTUBE MUSIC
+       Lagu: https://youtu.be/fMLDOTZ_rjE
+  ========================== -->
+  <iframe
+    id="musicPlayer"
+    width="0"
+    height="0"
+    src=""
+    allow="autoplay"
+></iframe>
+
+  <!-- JavaScript -->
+  <script src="script.js"></script>
+
+</body>
+</html>

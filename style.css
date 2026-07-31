@@ -1,0 +1,332 @@
+/* =========================
+   RESET
+========================= */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:linear-gradient(135deg,#ffd6ea,#fff5fa,#ffe4f1);
+    min-height:100vh;
+    overflow-x:hidden;
+    color:#5b3550;
+}
+
+/* =========================
+   CONTAINER
+========================= */
+.center{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:30px;
+}
+
+/* WAJIB: supaya popup benar-benar tersembunyi */
+.hidden{
+    display:none !important;
+}
+
+/* =========================
+   GLASS CARD
+========================= */
+.card{
+    width:100%;
+    max-width:900px;
+    padding:35px;
+    border-radius:28px;
+    margin:30px auto;
+    animation:fadeUp 1s ease;
+}
+
+.glass{
+    background:rgba(255,255,255,0.65);
+    backdrop-filter:blur(18px);
+    border:1px solid rgba(255,255,255,0.8);
+    box-shadow:
+        0 0 30px rgba(255,105,180,0.25),
+        0 0 60px rgba(255,182,193,0.18);
+}
+
+/* =========================
+   JUDUL
+========================= */
+h1{
+    text-align:center;
+    color:#ff4f9a;
+    font-size:2.5rem;
+    margin-bottom:10px;
+}
+
+h2{
+    text-align:center;
+    color:#ff5fa8;
+    margin-bottom:20px;
+}
+
+/* =========================
+   AMPOP
+========================= */
+.envelope{
+    font-size:80px;
+    text-align:center;
+    margin-bottom:20px;
+    animation:floatEnvelope 3s ease-in-out infinite;
+}
+
+@keyframes floatEnvelope{
+    0%,100%{
+        transform:translateY(0) rotate(0deg);
+    }
+    50%{
+        transform:translateY(-12px) rotate(-3deg);
+    }
+}
+
+/* =========================
+   INPUT
+========================= */
+input[type=password]{
+    width:100%;
+    padding:15px;
+    border:none;
+    outline:none;
+    border-radius:16px;
+    margin:18px 0;
+    font-size:16px;
+    background:white;
+    box-shadow:0 5px 15px rgba(255,105,180,0.1);
+}
+
+/* =========================
+   BUTTON
+========================= */
+button{
+    width:100%;
+    background:linear-gradient(135deg,#ff5fa8,#ff8fc8);
+    color:white;
+    border:none;
+    padding:15px;
+    border-radius:16px;
+    font-size:16px;
+    font-weight:600;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    transform:translateY(-3px);
+    box-shadow:0 12px 25px rgba(255,105,180,0.35);
+}
+
+/* =========================
+   ERROR
+========================= */
+.error{
+    color:#ff3b6b;
+    text-align:center;
+    margin-top:12px;
+    font-weight:600;
+}
+
+/* =========================
+   META INFO
+========================= */
+.meta{
+    background:rgba(255,255,255,0.75);
+    border-radius:18px;
+    padding:20px;
+    margin:25px 0;
+}
+
+.meta p{
+    margin:10px 0;
+}
+
+/* =========================
+   COUNTER
+========================= */
+.counter{
+    text-align:center;
+    margin:30px 0;
+}
+
+#counterText{
+    display:inline-block;
+    background:white;
+    padding:14px 24px;
+    border-radius:18px;
+    color:#ff4f9a;
+    font-weight:700;
+    font-size:1.2rem;
+    box-shadow:0 0 20px rgba(255,105,180,0.18);
+}
+
+/* =========================
+   MUSIC
+========================= */
+.music{
+    text-align:center;
+    margin:20px 0;
+}
+
+#musicBtn{
+    width:auto;
+    padding:12px 24px;
+}
+
+/* =========================
+   LETTER
+========================= */
+.letter{
+    background:rgba(255,255,255,0.9);
+    border-radius:20px;
+    padding:25px;
+    line-height:2;
+    white-space:pre-wrap;
+    min-height:350px;
+    box-shadow:inset 0 0 15px rgba(255,182,193,0.2);
+}
+
+/* =========================
+   QUIZ
+========================= */
+.q{
+    margin-bottom:30px;
+}
+
+.q p{
+    font-weight:700;
+    margin-bottom:12px;
+}
+
+.q label{
+    display:block;
+    background:rgba(255,255,255,0.75);
+    padding:14px;
+    border-radius:14px;
+    margin:10px 0;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.q label:hover{
+    background:#ffe9f5;
+    transform:translateX(5px);
+}
+
+.q input{
+    margin-right:8px;
+}
+
+/* =========================
+   POPUP
+========================= */
+.popup{
+    position:fixed;
+    inset:0;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:rgba(255,255,255,0.25);
+    backdrop-filter:blur(10px);
+    z-index:999;
+}
+
+.popup-card{
+    width:90%;
+    max-width:420px;
+    text-align:center;
+    padding:35px;
+    border-radius:28px;
+}
+
+/* =========================
+   TULIP BERJATUHAN
+========================= */
+.petals{
+    position:fixed;
+    inset:0;
+    pointer-events:none;
+    overflow:hidden;
+}
+
+.petals::before,
+.petals::after{
+    content:'🌷 🌷 🌷 🌷 🌷 🌷 🌷 🌷';
+    position:absolute;
+    top:-120px;
+    left:-10%;
+    width:120%;
+    font-size:32px;
+    opacity:0.75;
+    animation:fall 14s linear infinite;
+}
+
+.petals::after{
+    animation-delay:7s;
+    opacity:0.55;
+}
+
+@keyframes fall{
+    from{
+        transform:translateY(-120px) rotate(0deg);
+    }
+    to{
+        transform:translateY(110vh) rotate(10deg);
+    }
+}
+
+/* =========================
+   ANIMASI
+========================= */
+@keyframes fadeUp{
+    from{
+        opacity:0;
+        transform:translateY(30px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width:768px){
+    .card{
+        padding:22px;
+        margin:18px;
+    }
+
+    h1{
+        font-size:2rem;
+    }
+
+    h2{
+        font-size:1.4rem;
+    }
+
+    .envelope{
+        font-size:64px;
+    }
+
+    #counterText{
+        font-size:1rem;
+        padding:12px 18px;
+    }
+
+    .letter{
+        padding:18px;
+        min-height:280px;
+    }
+
+    button{
+        font-size:15px;
+    }
+}
